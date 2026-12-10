@@ -66,78 +66,79 @@ layout:
     - Replace all the following part with the following content (last update: Nov 05, 2026):
 
     ```
+    proxy-groups:
+      - { name: Ai+, type: select, proxies: ['🇩🇪 德国-BGP-03【优化】', '🇩🇪 德国-BGP-04【优化】', '🇩🇪 德国-BGP-01【优化】', '🇩🇪 德国-BGP-02【优化】', '🇺🇸 美国-BGP-05【优化】', '🇺🇸 美国-BGP-06【优化】', '🇺🇸 美国-BGP-07【优化】', '🇺🇸 美国-BGP-08【优化】', '🇺🇸 美国-BGP-09【优化】', '🇺🇳 官网 helloshudong.com|v202611', '🇺🇸 美国-BGP-03【优化】', '🇺🇸 美国-BGP-04【优化】', '🇺🇸 美国-BGP-01【优化】', '🇺🇸 美国-BGP-02【优化】', '🇯🇵 Pro-日本-BGP-01|v202611', '🇯🇵 Pro-日本-BGP-02|v202611', '🇯🇵 Pro-日本-BGP-03|v202611', '🇯🇵 Pro-日本-BGP-04|v202611', '🇯🇵 Pro-日本-BGP-05|v202611', '🇯🇵 Pro-日本-BGP-06|v202611', '🇸🇬 Pro-新加坡-BGP-01|v202611', '🇸🇬 Pro-新加坡-BGP-02|v202611', '🇸🇬 Pro-新加坡-BGP-03|v202611', '🇸🇬 Pro-新加坡-BGP-04|v202611', '🇺🇸 Pro-美国-BGP-01|v202611', '🇺🇸 Pro-美国-BGP-02|v202611', '🇺🇸 Pro-美国-BGP-03|v202611', '🇺🇸 Pro-美国-BGP-04|v202611', '🇺🇸 Pro-美国-BGP-05|v202611', '🇺🇸 Pro-美国-BGP-06', '🇺🇸 Pro-美国-BGP-07', '🇺🇸 Pro-美国-BGP-08', '🇺🇸 Pro-美国-BGP-09', '🇺🇸 Pro-美国-BGP-10', '🇺🇸 Pro-美国-BGP-11', '🇺🇸 Pro-美国-家宽-01(5倍率）|v202611', '🇺🇸 Pro-美国-家宽-02(5倍率）|v202611', '🇹🇼 Pro-台湾-BGP-01|v202611', '🇹🇼 Pro-台湾-BGP-02|v202611', '🇹🇼 Pro-台湾-BGP-03|v202611', '🇹🇼 Pro-台湾-家庭宽带-01|v202611', '🇰🇷 Pro-韩国-01|v202611', '🇰🇷 Pro-韩国-02|v202611', '🇰🇷 Pro-韩国-03|v202611', '🇲🇾 马来西亚-Pro-01|v202611', '🇲🇾 马来西亚-Pro-02|v202611', '🇹🇭 泰国-Pro-01|v202611', '🇻🇳 越南-Pro-01|v202611', '🇮🇳 印度-Pro-01|v202611', '🇦🇪 迪拜-Pro-01|v202611', '🇹🇷 土耳其-Pro-01|v202611', '🇬🇧 英国-Pro-01|v202611', '🇫🇷 法国-Pro-01|v202611', '🇮🇹 意大利-Pro-01|v202611', '🇨🇭 瑞士-Pro-01|v202611', '🇨🇦 加拿大-Pro-01|v202611', '🇧🇷 巴西-Pro-01|v202611', '🇦🇺 澳大利亚-Pro-01|v202611', '🇯🇵 Basic-日本-BGP-01|v202611', '🇯🇵 Basic-日本-BGP-02|v202611', '🇸🇬 Basic-新加坡-BGP-01|v202611', '🇸🇬 Basic-新加坡-BGP-02|v202611', '🇺🇸 Basic-美国-BGP-01|v202611', '🇺🇸 Basic-美国-BGP-02|v202611', '🇺🇸 Basic-美国-BGP-03|v202611', '🇺🇸 Basic-美国-BGP-04|v202611', '🇺🇸 Basic-美国-BGP-05|v202611', '🇺🇸 Basic-美国-BGP-06|v202611', '🇺🇸 Basic-美国-BGP-07|v202611', '🇺🇸 Basic-美国-BGP-08', '🇺🇸 Basic-美国-BGP-09', '🇺🇸 Basic-美国-BGP-10', '🇺🇸 Basic-美国-BGP-11', '🇺🇸 Basic-美国-BGP-12', '🇺🇸 Basic-美国-BGP-13', '🇹🇼 Basic-台湾-BGP-01|v202611', '🇹🇼 Basic-台湾-家庭宽带-01|v202611', '🇫🇮 Basic-芬兰-BGP-01|v202611'] }
     rule-providers:
-        Local-LAN: { type: http, behavior: classical, path: ./providers/rule/Local-LAN.yaml, url: https://wechat.frank-extend-jacques-oss.best/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Special/Local-LAN.yaml, interval: 21600 }
-        OpenAI: { type: http, behavior: classical, path: ./providers/rule/OpenAI.yaml, url: https://wechat.frank-extend-jacques-oss.best/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/OpenAI.yaml, interval: 21600 }
-        Claude: { type: http, behavior: classical, path: ./providers/rule/Claude.yaml, url: https://wechat.frank-extend-jacques-oss.best/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Claude.yaml, interval: 21600 }
-
+      Local-LAN: { type: http, behavior: classical, path: ./providers/rule/Local-LAN.yaml, url: https://wechat.frank-extend-jacques-oss.best/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Special/Local-LAN.yaml, interval: 21600 }
+      OpenAI: { type: http, behavior: classical, path: ./providers/rule/OpenAI.yaml, url: https://wechat.frank-extend-jacques-oss.best/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/OpenAI.yaml, interval: 21600 }
+      Claude: { type: http, behavior: classical, path: ./providers/rule/Claude.yaml, url: https://wechat.frank-extend-jacques-oss.best/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Claude.yaml, interval: 21600 }
     rules:
-        # 基础与局域网直连
-        - 'RULE-SET,Local-LAN,DIRECT'
-        - 'GEOIP,LAN,DIRECT'
+      # 基础与局域网直连
+      - 'RULE-SET,Local-LAN,DIRECT'
+      - 'GEOIP,LAN,DIRECT'
 
-        # 防止 WebRTC IP 泄露
-        - 'DOMAIN-KEYWORD,stun,REJECT'
-        - 'DOMAIN-KEYWORD,webrtc,REJECT'
-        - 'DST-PORT,3478,REJECT'
+      # 防止 WebRTC IP 泄露
+      - 'DOMAIN-KEYWORD,stun,REJECT'
+      - 'DOMAIN-KEYWORD,webrtc,REJECT'
+      - 'DST-PORT,3478,REJECT'
 
-        # 仅对 AI Studio 与 Gemini API 阻断 QUIC (UDP 443)，不影响正常 Google / YouTube 直连速度 (仅限 Mihomo / Clash Meta 内核)
-        - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,aistudio.google.com)),REJECT'
-        - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,generativelanguage.googleapis.com)),REJECT'
-        - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com)),REJECT'
-        - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,ai.google.dev)),REJECT'
+      # 仅对 AI Studio 与 Gemini API 阻断 QUIC (UDP 443)，不影响正常 Google / YouTube 直连度 (仅限 Mihomo / Clash Meta 内核)
+      - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,aistudio.google.com)),REJECT'
+      - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,generativelanguage.googleapiscom)),REJECT'
+      - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,alkalimakersuite-pa.clients6google.com)),REJECT'
+      - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,ai.google.dev)),REJECT'
 
-        # Claude
-        - 'RULE-SET,Claude,Ai+'
-        - 'DOMAIN-KEYWORD,anthropic,Ai+'
-        - 'DOMAIN-KEYWORD,claude-code,Ai+'
-        - 'DOMAIN-KEYWORD,cowork,Ai+'
-        - 'DOMAIN-KEYWORD,claude,Ai+'
-        - 'DOMAIN-SUFFIX,anthropic.com,Ai+'
-        - 'DOMAIN-SUFFIX,claude.ai,Ai+'
-        - 'DOMAIN-KEYWORD,cdn.anthropic.com,Ai+'
-        - 'DOMAIN-SUFFIX,claudeusercontent.com,Ai+'
+      # Claude
+      - 'RULE-SET,Claude,Ai+'
+      - 'DOMAIN-KEYWORD,anthropic,Ai+'
+      - 'DOMAIN-KEYWORD,claude-code,Ai+'
+      - 'DOMAIN-KEYWORD,cowork,Ai+'
+      - 'DOMAIN-KEYWORD,claude,Ai+'
+      - 'DOMAIN-SUFFIX,anthropic.com,Ai+'
+      - 'DOMAIN-SUFFIX,claude.ai,Ai+'
+      - 'DOMAIN-KEYWORD,cdn.anthropic.com,Ai+'
+      - 'DOMAIN-SUFFIX,claudeusercontent.com,Ai+'
 
-        # OpenAI
-        - 'RULE-SET,OpenAI,Ai+'
-        - 'DOMAIN-KEYWORD,openai,Ai+'
-        - 'DOMAIN-SUFFIX,openai.com,Ai+'
-        - 'DOMAIN-SUFFIX,chatgpt.com,Ai+'
-        - 'DOMAIN-SUFFIX,oaistatic.com,Ai+'
-        - 'DOMAIN-SUFFIX,oaiusercontent.com,Ai+'
-        - 'DOMAIN-SUFFIX,openaiapi-site.azureedge.net,Ai+' # 开发者平台与文档
+      # OpenAI
+      - 'RULE-SET,OpenAI,Ai+'
+      - 'DOMAIN-KEYWORD,openai,Ai+'
+      - 'DOMAIN-SUFFIX,openai.com,Ai+'
+      - 'DOMAIN-SUFFIX,chatgpt.com,Ai+'
+      - 'DOMAIN-SUFFIX,oaistatic.com,Ai+'
+      - 'DOMAIN-SUFFIX,oaiusercontent.com,Ai+'
+      - 'DOMAIN-SUFFIX,openaiapi-site.azureedge.net,Ai+' # 开发者平台与文档
 
-        # ChatGPT 高级语音模式 / 实时音视频流 (Voice & Realtime API)
-        - 'DOMAIN-SUFFIX,livekit.cloud,Ai+' # 语音模式核心
-        - 'DOMAIN-SUFFIX,turn.livekit.cloud,Ai+' # 语音模式穿透
+      # ChatGPT 高级语音模式 / 实时音视频流 (Voice & Realtime API)
+      - 'DOMAIN-SUFFIX,livekit.cloud,Ai+' # 语音模式核心
+      - 'DOMAIN-SUFFIX,turn.livekit.cloud,Ai+' # 语音模式穿透
 
-        # Gemini API & Google AI Studio (香港精简专用规则)
-        - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,Ai+'            # Gemini API 核心接口
-        - 'DOMAIN-SUFFIX,aistudio.google.com,Ai+'                          # Google AI Studio 网页端
-        - 'DOMAIN-SUFFIX,aistudio.withgoogle.com,Ai+'                      # AI Studio 关联域名
-        - 'DOMAIN-SUFFIX,makersuite.google.com,Ai+'                        # 旧版 AI Studio 重定向
-        - 'DOMAIN-SUFFIX,ai.google.dev,Ai+'                                # Gemini API 文档与开发者入口
-        - 'DOMAIN-SUFFIX,generativeai.google,Ai+'                          # Google Generative AI
-        - 'DOMAIN-SUFFIX,aistudio-pa.clients6.google.com,Ai+'              # AI Studio 后端接口
-        - 'DOMAIN-SUFFIX,aistudio-pa.googleapis.com,Ai+'                   # AI Studio 后端接口
-        - 'DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,Ai+'            # AI Studio 核心配置 RPC
-        - 'DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,Ai+'      # AI Studio 推理与密钥管理 RPC
-        - 'DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,Ai+' # AI Studio 流式输出通道
-        - 'DOMAIN-SUFFIX,developerprofiles-pa.googleapis.com,Ai+'          # 开发者资料校验
-        - 'DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,Ai+'           # 后端辅助接口
-        - 'DOMAIN-SUFFIX,usercontent.goog,Ai+'                             # AI Studio Build 预览沙盒
-        - 'DOMAIN-KEYWORD,generativelanguage,Ai+'
-        - 'DOMAIN-KEYWORD,alkalimakersuite,Ai+'
-        - 'DOMAIN-KEYWORD,alkalicore,Ai+'
-        - 'DOMAIN-KEYWORD,aistudio,Ai+'
-        - 'DOMAIN-KEYWORD,makersuite,Ai+'
+      # Gemini API & Google AI Studio (香港精简专用规则)
+      - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,Ai+'            # Gemini API 核接口
+      - 'DOMAIN-SUFFIX,aistudio.google.com,Ai+'                          # Google AIStudio 网页端
+      - 'DOMAIN-SUFFIX,aistudio.withgoogle.com,Ai+'                      # AI Studio 关域名
+      - 'DOMAIN-SUFFIX,makersuite.google.com,Ai+'                        # 旧版 AI Studio重定向
+      - 'DOMAIN-SUFFIX,ai.google.dev,Ai+'                                # Gemini API 文与开发者入口
+      - 'DOMAIN-SUFFIX,generativeai.google,Ai+'                          # GoogleGenerative AI
+      - 'DOMAIN-SUFFIX,aistudio-pa.clients6.google.com,Ai+'              # AI Studio 后接口
+      - 'DOMAIN-SUFFIX,aistudio-pa.googleapis.com,Ai+'                   # AI Studio 后接口
+      - 'DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,Ai+'            # AI Studio 核配置 RPC
+      - 'DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,Ai+'      # AI Studio 推与密钥管理 RPC
+      - 'DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,Ai+' # AIStudio 流式输出通道
+      - 'DOMAIN-SUFFIX,developerprofiles-pa.googleapis.com,Ai+'          # 开发者资料校验
+      - 'DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,Ai+'           # 后端辅助接口
+      - 'DOMAIN-SUFFIX,usercontent.goog,Ai+'                             # AI StudioBuild 预览沙盒
+      - 'DOMAIN-KEYWORD,generativelanguage,Ai+'
+      - 'DOMAIN-KEYWORD,alkalimakersuite,Ai+'
+      - 'DOMAIN-KEYWORD,alkalicore,Ai+'
+      - 'DOMAIN-KEYWORD,aistudio,Ai+'
+      - 'DOMAIN-KEYWORD,makersuite,Ai+'
 
-        # Gemini Notebook / NotebookLM (香港地区仍受限)
-        - 'DOMAIN-SUFFIX,notebook.google.com,Ai+'
-        - 'DOMAIN-SUFFIX,notebooklm.google.com,Ai+'
-        - 'DOMAIN-SUFFIX,notebooklm.google,Ai+'
+      # Gemini Notebook / NotebookLM (香港地区仍受限)
+      - 'DOMAIN-SUFFIX,notebook.google.com,Ai+'
+      - 'DOMAIN-SUFFIX,notebooklm.google.com,Ai+'
+      - 'DOMAIN-SUFFIX,notebooklm.google,Ai+'
 
-        - 'MATCH,DIRECT'
+      - 'MATCH,DIRECT'
     ```
 
     - Then, right click on the "Clash_HK.yaml" profile and modify the "Update Interval" to a very very very large number. Otherwise, the rules will be overwritten during automatic updates.
