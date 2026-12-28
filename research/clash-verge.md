@@ -63,19 +63,46 @@ layout:
     - Scroll down and find the `proxy-groups` section.
       <figure><img src="../.gitbook/assets/research/clash/proxy_group.png" alt=""><figcaption></figcaption></figure>
 
-    - Replace all the following part with the following content (last update: Nov 05, 2026):
+    - Replace all the following part with the following content (last update: Dec 28, 2026):
 
     ```
     proxy-groups:
-      - { name: Ai+, type: select, proxies: ['🇩🇪 德国-BGP-03【优化】', '🇩🇪 德国-BGP-04【优化】', '🇩🇪 德国-BGP-01【优化】', '🇩🇪 德国-BGP-02【优化】', '🇺🇸 美国-BGP-05【优化】', '🇺🇸 美国-BGP-06【优化】', '🇺🇸 美国-BGP-07【优化】', '🇺🇸 美国-BGP-08【优化】', '🇺🇸 美国-BGP-09【优化】', '🇺🇳 官网 helloshudong.com|v202611', '🇺🇸 美国-BGP-03【优化】', '🇺🇸 美国-BGP-04【优化】', '🇺🇸 美国-BGP-01【优化】', '🇺🇸 美国-BGP-02【优化】', '🇯🇵 Pro-日本-BGP-01|v202611', '🇯🇵 Pro-日本-BGP-02|v202611', '🇯🇵 Pro-日本-BGP-03|v202611', '🇯🇵 Pro-日本-BGP-04|v202611', '🇯🇵 Pro-日本-BGP-05|v202611', '🇯🇵 Pro-日本-BGP-06|v202611', '🇸🇬 Pro-新加坡-BGP-01|v202611', '🇸🇬 Pro-新加坡-BGP-02|v202611', '🇸🇬 Pro-新加坡-BGP-03|v202611', '🇸🇬 Pro-新加坡-BGP-04|v202611', '🇺🇸 Pro-美国-BGP-01|v202611', '🇺🇸 Pro-美国-BGP-02|v202611', '🇺🇸 Pro-美国-BGP-03|v202611', '🇺🇸 Pro-美国-BGP-04|v202611', '🇺🇸 Pro-美国-BGP-05|v202611', '🇺🇸 Pro-美国-BGP-06', '🇺🇸 Pro-美国-BGP-07', '🇺🇸 Pro-美国-BGP-08', '🇺🇸 Pro-美国-BGP-09', '🇺🇸 Pro-美国-BGP-10', '🇺🇸 Pro-美国-BGP-11', '🇺🇸 Pro-美国-家宽-01(5倍率）|v202611', '🇺🇸 Pro-美国-家宽-02(5倍率）|v202611', '🇹🇼 Pro-台湾-BGP-01|v202611', '🇹🇼 Pro-台湾-BGP-02|v202611', '🇹🇼 Pro-台湾-BGP-03|v202611', '🇹🇼 Pro-台湾-家庭宽带-01|v202611', '🇰🇷 Pro-韩国-01|v202611', '🇰🇷 Pro-韩国-02|v202611', '🇰🇷 Pro-韩国-03|v202611', '🇲🇾 马来西亚-Pro-01|v202611', '🇲🇾 马来西亚-Pro-02|v202611', '🇹🇭 泰国-Pro-01|v202611', '🇻🇳 越南-Pro-01|v202611', '🇮🇳 印度-Pro-01|v202611', '🇦🇪 迪拜-Pro-01|v202611', '🇹🇷 土耳其-Pro-01|v202611', '🇬🇧 英国-Pro-01|v202611', '🇫🇷 法国-Pro-01|v202611', '🇮🇹 意大利-Pro-01|v202611', '🇨🇭 瑞士-Pro-01|v202611', '🇨🇦 加拿大-Pro-01|v202611', '🇧🇷 巴西-Pro-01|v202611', '🇦🇺 澳大利亚-Pro-01|v202611', '🇯🇵 Basic-日本-BGP-01|v202611', '🇯🇵 Basic-日本-BGP-02|v202611', '🇸🇬 Basic-新加坡-BGP-01|v202611', '🇸🇬 Basic-新加坡-BGP-02|v202611', '🇺🇸 Basic-美国-BGP-01|v202611', '🇺🇸 Basic-美国-BGP-02|v202611', '🇺🇸 Basic-美国-BGP-03|v202611', '🇺🇸 Basic-美国-BGP-04|v202611', '🇺🇸 Basic-美国-BGP-05|v202611', '🇺🇸 Basic-美国-BGP-06|v202611', '🇺🇸 Basic-美国-BGP-07|v202611', '🇺🇸 Basic-美国-BGP-08', '🇺🇸 Basic-美国-BGP-09', '🇺🇸 Basic-美国-BGP-10', '🇺🇸 Basic-美国-BGP-11', '🇺🇸 Basic-美国-BGP-12', '🇺🇸 Basic-美国-BGP-13', '🇹🇼 Basic-台湾-BGP-01|v202611', '🇹🇼 Basic-台湾-家庭宽带-01|v202611', '🇫🇮 Basic-芬兰-BGP-01|v202611'] }
-    rule-providers:
-      Local-LAN: { type: http, behavior: classical, path: ./providers/rule/Local-LAN.yaml, url: https://wechat.frank-extend-jacques-oss.best/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Special/Local-LAN.yaml, interval: 21600 }
-      OpenAI: { type: http, behavior: classical, path: ./providers/rule/OpenAI.yaml, url: https://wechat.frank-extend-jacques-oss.best/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/OpenAI.yaml, interval: 21600 }
-      Claude: { type: http, behavior: classical, path: ./providers/rule/Claude.yaml, url: https://wechat.frank-extend-jacques-oss.best/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Claude.yaml, interval: 21600 }
+      - { name: 🎬ai, type: select, proxies: ['🇩🇪 德国-BGP-03【优化】', '🇩🇪 德国-BGP-04【优化】', '🇩🇪 德国-BGP-01【优化】', '🇩🇪 德国-BGP-02【优化】', '🇺🇸 美国-BGP-05【优化】', '🇺🇸 美国-BGP-06【优化】', '🇺🇸 美国-BGP-07【优化】', '🇺🇸 美国-BGP-08【优化】', '🇺🇸 美国-BGP-09【优化】', '🇺🇳 官网 helloshudong.com|v202611', '🇺🇸 美国-BGP-03【优化】', '🇺🇸 美国-BGP-04【优化】', '🇺🇸 美国-BGP-01【优化】', '🇺🇸 美国-BGP-02【优化】', '🇯🇵 Pro-日本-BGP-01|v202611', '🇯🇵 Pro-日本-BGP-02|v202611', '🇯🇵 Pro-日本-BGP-03|v202611', '🇯🇵 Pro-日本-BGP-04|v202611', '🇯🇵 Pro-日本-BGP-05|v202611', '🇯🇵 Pro-日本-BGP-06|v202611', '🇸🇬 Pro-新加坡-BGP-01|v202611', '🇸🇬 Pro-新加坡-BGP-02|v202611', '🇸🇬 Pro-新加坡-BGP-03|v202611', '🇸🇬 Pro-新加坡-BGP-04|v202611', '🇺🇸 Pro-美国-BGP-01|v202611', '🇺🇸 Pro-美国-BGP-02|v202611', '🇺🇸 Pro-美国-BGP-03|v202611', '🇺🇸 Pro-美国-BGP-04|v202611', '🇺🇸 Pro-美国-BGP-05|v202611', '🇺🇸 Pro-美国-BGP-06', '🇺🇸 Pro-美国-BGP-07', '🇺🇸 Pro-美国-BGP-08', '🇺🇸 Pro-美国-BGP-09', '🇺🇸 Pro-美国-BGP-10', '🇺🇸 Pro-美国-BGP-11', '🇺🇸 Pro-美国-家宽-01(5倍率）|v202611', '🇺🇸 Pro-美国-家宽-02(5倍率）|v202611', '🇹🇼 Pro-台湾-BGP-01|v202611', '🇹🇼 Pro-台湾-BGP-02|v202611', '🇹🇼 Pro-台湾-BGP-03|v202611', '🇹🇼 Pro-台湾-家庭宽带-01|v202611', '🇰🇷 Pro-韩国-01|v202611', '🇰🇷 Pro-韩国-02|v202611', '🇰🇷 Pro-韩国-03|v202611', '🇲🇾 马来西亚-Pro-01|v202611', '🇲🇾 马来西亚-Pro-02|v202611', '🇹🇭 泰国-Pro-01|v202611', '🇻🇳 越南-Pro-01|v202611', '🇮🇳 印度-Pro-01|v202611', '🇦🇪 迪拜-Pro-01|v202611', '🇹🇷 土耳其-Pro-01|v202611', '🇬🇧 英国-Pro-01|v202611', '🇫🇷 法国-Pro-01|v202611', '🇮🇹 意大利-Pro-01|v202611', '🇨🇭 瑞士-Pro-01|v202611', '🇨🇦 加拿大-Pro-01|v202611', '🇧🇷 巴西-Pro-01|v202611', '🇦🇺 澳大利亚-Pro-01|v202611', '🇯🇵 Basic-日本-BGP-01|v202611', '🇯🇵 Basic-日本-BGP-02|v202611', '🇸🇬 Basic-新加坡-BGP-01|v202611', '🇸🇬 Basic-新加坡-BGP-02|v202611', '🇺🇸 Basic-美国-BGP-01|v202611', '🇺🇸 Basic-美国-BGP-02|v202611', '🇺🇸 Basic-美国-BGP-03|v202611', '🇺🇸 Basic-美国-BGP-04|v202611', '🇺🇸 Basic-美国-BGP-05|v202611', '🇺🇸 Basic-美国-BGP-06|v202611', '🇺🇸 Basic-美国-BGP-07|v202611', '🇺🇸 Basic-美国-BGP-08', '🇺🇸 Basic-美国-BGP-09', '🇺🇸 Basic-美国-BGP-10', '🇺🇸 Basic-美国-BGP-11', '🇺🇸 Basic-美国-BGP-12', '🇺🇸 Basic-美国-BGP-13', '🇹🇼 Basic-台湾-BGP-01|v202611', '🇹🇼 Basic-台湾-家庭宽带-01|v202611', '🇫🇮 Basic-芬兰-BGP-01|v202611'] }
     rules:
-      # 基础与局域网直连
-      - 'RULE-SET,Local-LAN,DIRECT'
-      - 'GEOIP,LAN,DIRECT'
+      - 'DOMAIN,sub-2025.gwshudong.lol,DIRECT'
+      - 'DOMAIN-SUFFIX,smtp,DIRECT'
+      - 'DOMAIN-KEYWORD,aria2,DIRECT'
+      - 'DOMAIN-SUFFIX,anthropic.com,🎬ai'
+      - 'DOMAIN-SUFFIX,claude.ai,🎬ai'
+      - 'DOMAIN-SUFFIX,claude.com,🎬ai'
+      - 'DOMAIN-SUFFIX,claude.dev,🎬ai'
+      - 'DOMAIN-SUFFIX,clau.de,🎬ai'
+      - 'DOMAIN-SUFFIX,claudeusercontent.com,🎬ai'
+      - 'DOMAIN-SUFFIX,claudemcpclient.com,🎬ai'
+      - 'DOMAIN-SUFFIX,claudemcpcontent.com,🎬ai'
+      - 'DOMAIN,servd-anthropic-website.b-cdn.net,🎬ai'
+      - 'DOMAIN-SUFFIX,openai.com,🎬ai'
+      - 'DOMAIN-SUFFIX,openai.org,🎬ai'
+      - 'DOMAIN-SUFFIX,chatgpt.com,🎬ai'
+      - 'DOMAIN-SUFFIX,chatgpt.site,🎬ai'
+      - 'DOMAIN-SUFFIX,chat.com,🎬ai'
+      - 'DOMAIN-SUFFIX,sora.com,🎬ai'
+      - 'DOMAIN-SUFFIX,crixet.com,🎬ai'
+      - 'DOMAIN-SUFFIX,ai.com,🎬ai'
+      - 'DOMAIN-SUFFIX,oaistatic.com,🎬ai'
+      - 'DOMAIN-SUFFIX,oaiusercontent.com,🎬ai'
+      - 'DOMAIN-SUFFIX,oaistatsig.com,🎬ai'
+      - 'DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net,🎬ai'
+      - 'DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🎬ai'
+      - 'DOMAIN,openaiassets.blob.core.windows.net,🎬ai'
+      - 'DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,🎬ai'
+      - 'DOMAIN,openaicom.imgix.net,🎬ai'
+      - 'DOMAIN,openaicomproductionae4b.blob.core.windows.net,🎬ai'
+      - 'DOMAIN,production-openaicom-storage.azureedge.net,🎬ai'
+      - 'DOMAIN-KEYWORD,chatgpt-async-webps-prod,🎬ai'
+      - 'DOMAIN-SUFFIX,chatgpt.livekit.cloud,🎬ai'
+      - 'DOMAIN-SUFFIX,host.livekit.cloud,🎬ai'
+      - 'DOMAIN-SUFFIX,turn.livekit.cloud,🎬ai'
 
       # 防止 WebRTC IP 泄露
       - 'DOMAIN-KEYWORD,stun,REJECT'
@@ -89,55 +116,67 @@ layout:
       - 'AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,ai.google.dev)),REJECT'
 
       # Claude
-      - 'RULE-SET,Claude,Ai+'
-      - 'DOMAIN-KEYWORD,anthropic,Ai+'
-      - 'DOMAIN-KEYWORD,claude-code,Ai+'
-      - 'DOMAIN-KEYWORD,cowork,Ai+'
-      - 'DOMAIN-KEYWORD,claude,Ai+'
-      - 'DOMAIN-SUFFIX,anthropic.com,Ai+'
-      - 'DOMAIN-SUFFIX,claude.ai,Ai+'
-      - 'DOMAIN-KEYWORD,cdn.anthropic.com,Ai+'
-      - 'DOMAIN-SUFFIX,claudeusercontent.com,Ai+'
+      - 'DOMAIN-KEYWORD,anthropic,🎬ai'
+      - 'DOMAIN-KEYWORD,claude-code,🎬ai'
+      - 'DOMAIN-KEYWORD,cowork,🎬ai'
+      - 'DOMAIN-KEYWORD,claude,🎬ai'
+      - 'DOMAIN-SUFFIX,anthropic.com,🎬ai'
+      - 'DOMAIN-SUFFIX,claude.ai,🎬ai'
+      - 'DOMAIN-KEYWORD,cdn.anthropic.com,🎬ai'
+      - 'DOMAIN-SUFFIX,claudeusercontent.com,🎬ai'
 
       # OpenAI
-      - 'RULE-SET,OpenAI,Ai+'
-      - 'DOMAIN-KEYWORD,openai,Ai+'
-      - 'DOMAIN-SUFFIX,openai.com,Ai+'
-      - 'DOMAIN-SUFFIX,chatgpt.com,Ai+'
-      - 'DOMAIN-SUFFIX,oaistatic.com,Ai+'
-      - 'DOMAIN-SUFFIX,oaiusercontent.com,Ai+'
-      - 'DOMAIN-SUFFIX,openaiapi-site.azureedge.net,Ai+' # 开发者平台与文档
+      - 'DOMAIN-KEYWORD,openai,🎬ai'
+      - 'DOMAIN-SUFFIX,openai.com,🎬ai'
+      - 'DOMAIN-SUFFIX,chatgpt.com,🎬ai'
+      - 'DOMAIN-SUFFIX,oaistatic.com,🎬ai'
+      - 'DOMAIN-SUFFIX,oaiusercontent.com,🎬ai'
+      - 'DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🎬ai' # 开发者平台与文档
 
       # ChatGPT 高级语音模式 / 实时音视频流 (Voice & Realtime API)
-      - 'DOMAIN-SUFFIX,livekit.cloud,Ai+' # 语音模式核心
-      - 'DOMAIN-SUFFIX,turn.livekit.cloud,Ai+' # 语音模式穿透
+      - 'DOMAIN-SUFFIX,livekit.cloud,🎬ai' # 语音模式核心
+      - 'DOMAIN-SUFFIX,turn.livekit.cloud,🎬ai' # 语音模式穿透
 
       # Gemini API & Google AI Studio (香港精简专用规则)
-      - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,Ai+'            # Gemini API 核接口
-      - 'DOMAIN-SUFFIX,aistudio.google.com,Ai+'                          # Google AIStudio 网页端
-      - 'DOMAIN-SUFFIX,aistudio.withgoogle.com,Ai+'                      # AI Studio 关域名
-      - 'DOMAIN-SUFFIX,makersuite.google.com,Ai+'                        # 旧版 AI Studio重定向
-      - 'DOMAIN-SUFFIX,ai.google.dev,Ai+'                                # Gemini API 文与开发者入口
-      - 'DOMAIN-SUFFIX,generativeai.google,Ai+'                          # GoogleGenerative AI
-      - 'DOMAIN-SUFFIX,aistudio-pa.clients6.google.com,Ai+'              # AI Studio 后接口
-      - 'DOMAIN-SUFFIX,aistudio-pa.googleapis.com,Ai+'                   # AI Studio 后接口
-      - 'DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,Ai+'            # AI Studio 核配置 RPC
-      - 'DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,Ai+'      # AI Studio 推与密钥管理 RPC
-      - 'DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,Ai+' # AIStudio 流式输出通道
-      - 'DOMAIN-SUFFIX,developerprofiles-pa.googleapis.com,Ai+'          # 开发者资料校验
-      - 'DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,Ai+'           # 后端辅助接口
-      - 'DOMAIN-SUFFIX,usercontent.goog,Ai+'                             # AI StudioBuild 预览沙盒
-      - 'DOMAIN-KEYWORD,generativelanguage,Ai+'
-      - 'DOMAIN-KEYWORD,alkalimakersuite,Ai+'
-      - 'DOMAIN-KEYWORD,alkalicore,Ai+'
-      - 'DOMAIN-KEYWORD,aistudio,Ai+'
-      - 'DOMAIN-KEYWORD,makersuite,Ai+'
+      - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com,🎬ai'            # Gemini API 核接口
+      - 'DOMAIN-SUFFIX,aistudio.google.com,🎬ai'                          # Google AIStudio 网页端
+      - 'DOMAIN-SUFFIX,aistudio.withgoogle.com,🎬ai'                      # AI Studio 关域名
+      - 'DOMAIN-SUFFIX,makersuite.google.com,🎬ai'                        # 旧版 AI Studio重定向
+      - 'DOMAIN-SUFFIX,ai.google.dev,🎬ai'                                # Gemini API 文与开发者入口
+      - 'DOMAIN-SUFFIX,generativeai.google,🎬ai'                          # GoogleGenerative AI
+      - 'DOMAIN-SUFFIX,aistudio-pa.clients6.google.com,🎬ai'              # AI Studio 后接口
+      - 'DOMAIN-SUFFIX,aistudio-pa.googleapis.com,🎬ai'                   # AI Studio 后接口
+      - 'DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,🎬ai'            # AI Studio 核配置 RPC
+      - 'DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🎬ai'      # AI Studio 推与密钥管理 RPC
+      - 'DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,🎬ai' # AIStudio 流式输出通道
+      - 'DOMAIN-SUFFIX,developerprofiles-pa.googleapis.com,🎬ai'          # 开发者资料校验
+      - 'DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🎬ai'           # 后端辅助接口
+      - 'DOMAIN-SUFFIX,usercontent.goog,🎬ai'                             # AI StudioBuild 预览沙盒
+      - 'DOMAIN-KEYWORD,generativelanguage,🎬ai'
+      - 'DOMAIN-KEYWORD,alkalimakersuite,🎬ai'
+      - 'DOMAIN-KEYWORD,alkalicore,🎬ai'
+      - 'DOMAIN-KEYWORD,aistudio,🎬ai'
+      - 'DOMAIN-KEYWORD,makersuite,🎬ai'
 
       # Gemini Notebook / NotebookLM (香港地区仍受限)
-      - 'DOMAIN-SUFFIX,notebook.google.com,Ai+'
-      - 'DOMAIN-SUFFIX,notebooklm.google.com,Ai+'
-      - 'DOMAIN-SUFFIX,notebooklm.google,Ai+'
+      - 'DOMAIN-SUFFIX,notebook.google.com,🎬ai'
+      - 'DOMAIN-SUFFIX,notebooklm.google.com,🎬ai'
+      - 'DOMAIN-SUFFIX,notebooklm.google,🎬ai'
 
+      - 'IP-CIDR,192.168.0.0/16,DIRECT'
+      - 'IP-CIDR,10.0.0.0/8,DIRECT'
+      - 'IP-CIDR,172.16.0.0/12,DIRECT'
+      - 'IP-CIDR,127.0.0.0/8,DIRECT'
+      - 'IP-CIDR,100.64.0.0/10,DIRECT'
+      - 'IP-CIDR,169.254.0.0/16,DIRECT'
+      - 'IP-CIDR,224.0.0.0/4,DIRECT'
+      - 'IP-CIDR,255.255.255.255/32,DIRECT'
+      - 'IP-CIDR6,::1/128,DIRECT'
+      - 'IP-CIDR6,fc00::/7,DIRECT'
+      - 'IP-CIDR6,fe80::/10,DIRECT'
+      - 'IP-CIDR6,ff00::/8,DIRECT'
+      - 'IP-CIDR,119.28.28.28/32,DIRECT,no-resolve'
+      - 'GEOIP,CN,DIRECT'
       - 'MATCH,DIRECT'
     ```
 
